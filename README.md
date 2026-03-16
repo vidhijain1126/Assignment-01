@@ -5,7 +5,7 @@ It includes header, navigation, article, form, video, details tag, and footer.
 
 ## 🔗 Live Demo
 
-Netlify Link: https//:netlify.com
+Netlify Link: [https//:netlify.com](https://asssignment-01.netlify.app/)
 
 ## 📌 Features
 
